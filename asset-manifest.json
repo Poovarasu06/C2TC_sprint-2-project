@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/C2TC_sprint-2-project/static/css/main.5ac07ca5.css",
+    "main.js": "/C2TC_sprint-2-project/static/js/main.9b744d3f.js",
+    "static/js/453.a324968d.chunk.js": "/C2TC_sprint-2-project/static/js/453.a324968d.chunk.js",
+    "index.html": "/C2TC_sprint-2-project/index.html",
+    "main.5ac07ca5.css.map": "/C2TC_sprint-2-project/static/css/main.5ac07ca5.css.map",
+    "main.9b744d3f.js.map": "/C2TC_sprint-2-project/static/js/main.9b744d3f.js.map",
+    "453.a324968d.chunk.js.map": "/C2TC_sprint-2-project/static/js/453.a324968d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5ac07ca5.css",
+    "static/js/main.9b744d3f.js"
+  ]
+}
